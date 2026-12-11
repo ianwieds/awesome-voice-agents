@@ -216,7 +216,7 @@ A voice agent is an AI agent you talk to: it listens, decides what to do, and an
 - [Full-Duplex-Bench](https://github.com/DanielLin94144/Full-Duplex-Bench) - Benchmark for turn-taking and overlap handling in full-duplex speech models.
 - [Hamming](https://hamming.ai) - Testing and production monitoring for enterprise voice agents.
 - [tau2-bench](https://github.com/sierra-research/tau2-bench) - Sierra's customer service agent benchmark with a full-duplex voice mode.
-- [TestMu AI](https://www.testmuai.com/voice-agent-testing/) - Simulated callers that test voice agents over web audio and real phone calls.
+- [TestMu AI Venus](https://www.testmuai.com/venus/) - Research TTS model that sets a test caller's voice, accent, emotion and in-speech sounds.
 - [TTS Arena](https://huggingface.co/spaces/TTS-AGI/TTS-Arena-V2) - Blind listening arena that ranks TTS models by human votes.
 - [VoiceBench](https://github.com/MatthewCYM/VoiceBench) - Benchmark for LLM-based voice assistants on spoken instructions.
 - [voicetest](https://github.com/voicetestdev/voicetest) - Open-source harness that simulates calls with voice agents and scores them with LLM judges.
