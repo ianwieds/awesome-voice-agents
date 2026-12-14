@@ -215,6 +215,7 @@ A voice agent is an AI agent you talk to: it listens, decides what to do, and an
 - [EVA](https://github.com/ServiceNow/eva) - ServiceNow framework that scores voice agents on task accuracy and spoken experience.
 - [Full-Duplex-Bench](https://github.com/DanielLin94144/Full-Duplex-Bench) - Benchmark for turn-taking and overlap handling in full-duplex speech models.
 - [Hamming](https://hamming.ai) - Testing and production monitoring for enterprise voice agents.
+- [Noveum NovaSynth](https://noveum.ai/en/novasynth) - Tests voice and chat agents with persona calls over phone or LiveKit, then scores each call.
 - [tau2-bench](https://github.com/sierra-research/tau2-bench) - Sierra's customer service agent benchmark with a full-duplex voice mode.
 - [TTS Arena](https://huggingface.co/spaces/TTS-AGI/TTS-Arena-V2) - Blind listening arena that ranks TTS models by human votes.
 - [VoiceBench](https://github.com/MatthewCYM/VoiceBench) - Benchmark for LLM-based voice assistants on spoken instructions.
