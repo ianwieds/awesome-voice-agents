@@ -208,6 +208,7 @@ A voice agent is an AI agent you talk to: it listens, decides what to do, and an
 
 ## Testing and evaluation
 
+- [AICC Bench](https://huggingface.co/datasets/sungguk/aicc-bench) - Tests when a voice agent should search and whether callers hear correct answers in time.
 - [Artificial Analysis Speech to Speech](https://artificialanalysis.ai/speech-to-speech) - Leaderboard that compares speech-to-speech models on quality, speed and price.
 - [Big Bench Audio](https://huggingface.co/datasets/ArtificialAnalysis/big_bench_audio) - Spoken version of Big Bench Hard questions for testing reasoning in voice models.
 - [Cekura](https://www.cekura.ai) - Automated testing and monitoring for voice and chat agents.
