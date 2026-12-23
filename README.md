@@ -63,6 +63,7 @@ A voice agent is an AI agent you talk to: it listens, decides what to do, and an
 - [Call Center AI](https://github.com/microsoft/call-center-ai) - Microsoft sample that places and answers phone calls with an AI agent on Azure.
 - [Dograh](https://github.com/dograh-hq/dograh) - Self-hosted voice agent platform with a visual workflow builder, an open alternative to Vapi.
 - [Rapida](https://github.com/rapidaai/voice-ai) - Open-source voice AI orchestration platform for building and running voice agents.
+- [ShipVoice Pro](https://shipvoice.dev/) - White-label voice agent platform on LiveKit Agents that agencies run on their own accounts.
 
 ### Assistants and devices
 
